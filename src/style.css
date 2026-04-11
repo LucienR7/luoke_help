@@ -1,33 +1,27 @@
-@import url("https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap");
 
 :root {
-    --rk-primary: #3f83bd;
-    --rk-primary-soft: #67a9de;
-    --rk-secondary: #2f6fa5;
-    --rk-accent: #9dc8ea;
+    --rk-primary: #123c56;
+    --rk-primary-soft: #0f766e;
+    --rk-secondary: #9a3412;
+    --rk-accent: #f59e0b;
 
-    --rk-bg-1: #f7fbff;
-    --rk-bg-2: #edf5ff;
-    --rk-surface: #ffffff;
-    --rk-surface-soft: #f7fbff;
-    --rk-border-soft: rgba(148, 188, 225, 0.45);
+    --rk-bg-1: #fbf4e8;
+    --rk-bg-2: #f3efe4;
+    --rk-surface: rgba(255, 255, 255, 0.8);
+    --rk-surface-soft: rgba(255, 251, 245, 0.9);
+    --rk-border-soft: rgba(18, 60, 86, 0.08);
 
-    --rk-text: #1a1b21;
-    --rk-text-soft: #3f5366;
-    --rk-text-muted: #6c8094;
+    --rk-text: #17212f;
+    --rk-text-soft: #3f4957;
+    --rk-text-muted: #6a7280;
 
     --rk-radius-sm: 12px;
     --rk-radius-md: 16px;
     --rk-radius-lg: 24px;
-    --rk-shadow: 0 20px 40px rgba(63, 131, 189, 0.12);
+    --rk-shadow: 0 24px 60px rgba(18, 60, 86, 0.1);
 
-    font-family:
-        "Plus Jakarta Sans",
-        system-ui,
-        -apple-system,
-        Segoe UI,
-        Roboto,
-        sans-serif;
+    font-family: "Space Grotesk", "PingFang SC", "Microsoft YaHei", sans-serif;
     line-height: 1.5;
     font-weight: 400;
     color: var(--rk-text);
@@ -37,11 +31,10 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 
-    --el-color-primary: var(--rk-primary);
+    --el-color-primary: var(--rk-primary-soft);
     --el-border-radius-base: var(--rk-radius-md);
     --el-font-family:
-        "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto,
-        sans-serif;
+        "Space Grotesk", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 *,
@@ -59,16 +52,9 @@ body,
 
 body {
     background:
-        radial-gradient(
-            circle at top left,
-            rgba(103, 169, 222, 0.2),
-            transparent 38%
-        ),
-        radial-gradient(
-            circle at 90% 85%,
-            rgba(157, 200, 234, 0.18),
-            transparent 32%
-        ),
+        radial-gradient(circle at 16% 12%, rgba(245, 158, 11, 0.16), transparent 38%),
+        radial-gradient(circle at 85% 22%, rgba(15, 118, 110, 0.16), transparent 28%),
+        radial-gradient(circle at 82% 80%, rgba(18, 60, 86, 0.08), transparent 26%),
         linear-gradient(180deg, var(--rk-bg-1), var(--rk-bg-2));
     color: var(--rk-text);
 }
@@ -80,9 +66,9 @@ h4,
 h5,
 h6 {
     margin: 0;
-    font-family: "Epilogue", "Plus Jakarta Sans", sans-serif;
+    font-family: "Fraunces", "Times New Roman", serif;
     color: var(--rk-primary);
-    letter-spacing: 0.2px;
+    letter-spacing: 0.01em;
 }
 
 p {
@@ -91,7 +77,7 @@ p {
 }
 
 a {
-    color: var(--rk-primary);
+    color: var(--rk-primary-soft);
     text-decoration: none;
 }
 
@@ -100,17 +86,21 @@ a:hover {
 }
 
 .rk-card {
-    background: rgba(255, 255, 255, 0.9);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.82),
+        rgba(255, 250, 244, 0.76)
+    );
     border: 1px solid var(--rk-border-soft);
-    border-radius: var(--rk-radius-lg);
+    border-radius: 30px;
     box-shadow: var(--rk-shadow);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
 }
 
 * {
     scrollbar-width: thin;
-    scrollbar-color: rgba(63, 131, 189, 0.45) transparent;
+    scrollbar-color: rgba(15, 118, 110, 0.35) transparent;
 }
 
 *::-webkit-scrollbar {
@@ -119,7 +109,7 @@ a:hover {
 }
 
 *::-webkit-scrollbar-thumb {
-    background: rgba(63, 131, 189, 0.45);
+    background: rgba(15, 118, 110, 0.35);
     border-radius: 999px;
 }
 
